@@ -1,5 +1,5 @@
 <template>
-  <section class="max-w-[1400px] mx-auto px-8 lg:px-16 pt-6 pb-16 bg-[#F5F5F5]">
+  <section id="food" class="max-w-[1400px] mx-auto px-8 lg:px-16 pt-6 pb-16 bg-[#F5F5F5]">
 
     <!-- Header -->
     <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 gap-4">
@@ -24,7 +24,7 @@
           <a href="#" class="text-white/60 text-sm underline hover:text-white transition-colors">Buy Product</a>
         </div>
         <img src="/food_dry_kibble.png" alt="Dry Kibble Food"
-          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+          class="absolute -right-4 -bottom-4 h-[110%] w-[60%] object-contain opacity-100 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-700 pointer-events-none drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" />
       </div>
 
       <!-- Card 2: Wet Food -->
@@ -37,7 +37,7 @@
           <a href="#" class="text-[#495166] text-sm underline hover:text-[#1c1e27] transition-colors">Buy Product</a>
         </div>
         <img src="/food_wet_canned.png" alt="Wet Canned Food"
-          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+          class="absolute -right-4 -bottom-4 h-[110%] w-[60%] object-contain opacity-100 group-hover:scale-110 group-hover:rotate-3 transition-all duration-700 pointer-events-none drop-shadow-[0_20px_50px_rgba(0,0,0,0.15)]" />
       </div>
 
       <!-- Card 3: Raw Freeze Dried -->
@@ -50,7 +50,7 @@
           <a href="#" class="text-white/60 text-sm underline hover:text-white transition-colors">Buy Product</a>
         </div>
         <img src="/food_raw_freeze.png" alt="Raw Freeze Dried Food"
-          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+          class="absolute -right-4 -bottom-4 h-[110%] w-[60%] object-contain opacity-100 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-700 pointer-events-none drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" />
       </div>
 
     </div>
@@ -67,7 +67,7 @@
           <a href="#" class="text-[#495166] text-sm underline hover:text-[#1c1e27] transition-colors">Buy Product</a>
         </div>
         <img src="/food_organic.png" alt="Organic Natural Food"
-          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+          class="absolute -right-4 -bottom-4 h-[110%] w-[60%] object-contain opacity-100 group-hover:scale-110 group-hover:rotate-3 transition-all duration-700 pointer-events-none drop-shadow-[0_20px_50px_rgba(0,0,0,0.15)]" />
       </div>
 
       <!-- Card 5: Kitten Food -->
@@ -79,15 +79,15 @@
           <a href="#" class="text-white/60 text-sm underline hover:text-white transition-colors">Buy Product</a>
         </div>
         <img src="/food_kitten.png" alt="Kitten Specific Food"
-          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+          class="absolute -right-4 -bottom-4 h-[110%] w-[60%] object-contain opacity-100 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-700 pointer-events-none drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" />
       </div>
 
       <!-- Discover Link -->
       <div class="flex items-center justify-center">
-        <a href="#"
+        <router-link to="/food"
           class="text-[#ff734d] font-bold text-lg underline underline-offset-8 decoration-2 hover:opacity-70 transition-opacity whitespace-nowrap">
           discover more products
-        </a>
+        </router-link>
       </div>
 
     </div>

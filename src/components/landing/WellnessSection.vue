@@ -1,5 +1,5 @@
 <template>
-  <section
+  <section id="wellness"
     class="max-w-[1400px] mx-auto px-8 lg:px-16 py-12 bg-[#f0f1f3] relative overflow-hidden rounded-[4rem] my-10">
     <!-- Background Squiggles -->
     <svg class="absolute right-0 top-0 w-64 h-64 text-[#ff734d] opacity-40 -z-0 pointer-events-none"
@@ -10,16 +10,15 @@
       viewBox="0 0 200 100">
       <path d="M0 80 Q 50 20, 100 80 T 200 80" stroke="currentColor" stroke-width="4" fill="none" />
     </svg>
-
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
       <!-- Left Content -->
       <div class="flex flex-col items-start gap-8">
         <div>
           <h2 class="text-6xl font-black text-[#1c1e27] leading-[0.95] mb-6">
-            Wellness<br />Consultations
+            The Perfection Of<br />Groomed Cats
           </h2>
           <p class="text-[#495166] text-xl font-medium leading-relaxed max-w-[380px]">
-            ensure your cat's health with expert wellness consultations
+            at maw care, we take pride in pampering and grooming every cat to their finest.
           </p>
         </div>
 

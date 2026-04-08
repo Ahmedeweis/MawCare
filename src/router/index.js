@@ -5,7 +5,11 @@ const routes = [
     name: 'home',
     component: () => import('../views/HomeView.vue')
   },
-
+  {
+    path: '/food',
+    name: 'food',
+    component: () => import('../views/FoodView.vue')
+  },
 ]
 const router = createRouter({
   history: createWebHistory(),

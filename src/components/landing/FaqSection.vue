@@ -1,5 +1,5 @@
 <template>
-  <section class="max-w-[1400px] mx-auto px-8 lg:px-16 py-20 bg-[#F5F5F5]">
+  <section id="faq" class="max-w-[1400px] mx-auto px-8 lg:px-16 py-20 bg-[#F5F5F5]">
     <div class="max-w-3xl mx-auto">
 
       <h2 class="text-5xl font-black text-[#1c1e27] text-center mb-14">FAQ</h2>

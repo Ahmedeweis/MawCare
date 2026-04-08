@@ -1,5 +1,5 @@
 <template>
-  <section class="max-w-[1400px] mx-auto px-8 lg:px-16 py-24 bg-[#F5F5F5] relative overflow-hidden">
+  <section id="training" class="max-w-[1400px] mx-auto px-8 lg:px-16 py-24 bg-[#F5F5F5] relative overflow-hidden">
 
     <!-- Background squiggly lines (top-left & bottom-right) -->
     <svg class="absolute left-0 top-8 w-24 h-24 text-[#1c1e27] opacity-20 pointer-events-none" viewBox="0 0 100 100">
