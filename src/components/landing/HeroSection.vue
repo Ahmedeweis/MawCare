@@ -1,6 +1,6 @@
 <template>
   <section
-    class="max-w-[1440px] mx-auto px-16 pb-24 relative flex flex-col lg:flex-row items-center justify-between min-h-[85vh] overflow-hidden bg-transparent">
+    class="w-full px-8 lg:px-16 pb-24 relative flex flex-col lg:flex-row items-center justify-between min-h-screen overflow-hidden bg-transparent">
 
     <!-- LEFT COLUMN -->
     <div class="lg:w-[30%] flex flex-col items-start z-20 self-stretch justify-between">
@@ -39,7 +39,7 @@
           </div>
         </div>
         <a href="#"
-          class="text-sm font-bold text-[#495166] underline underline-offset-4 decoration-2 hover:text-[#1c1e27] transition-colors inline-block mb-4">
+          class="text-sm mt-12 font-bold text-[#495166] underline underline-offset-4 decoration-2 hover:text-[#1c1e27] transition-colors inline-block mb-4">
           Check Out All Google Reviews
         </a>
       </div>
@@ -81,11 +81,11 @@
         </div>
 
         <!-- Woman Photo -->
-        <img src="/woman.png" alt="Happy woman with cat" class="h-[200px] object-cover shadow-2xl mix-blend-normal" />
+        <img src="/woman.png" alt="Happy woman with cat" class="h-[320px] object-cover shadow-2xl mix-blend-normal" />
       </div>
 
       <!-- Bottom Right Text -->
-      <div class="text-right w-full">
+      <div class="text-left" dir="rtl">
         <p class="text-[#495166] font-bold text-lg leading-tight tracking-wide mb-1">
           Trusted By Cat<br />Owners
         </p>

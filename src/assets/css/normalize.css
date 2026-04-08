@@ -349,3 +349,15 @@ template {
 [hidden] {
   display: none;
 }
+
+/* =============================================
+   Global UX Enhancements
+   ============================================= */
+
+button,
+a,
+[role="button"],
+label[for],
+summary {
+  cursor: pointer;
+}

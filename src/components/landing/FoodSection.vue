@@ -1,98 +1,101 @@
 <template>
-  <section class="px-8 py-16 bg-[#F5F5F5]">
-    <div class="max-w-7xl mx-auto">
+  <section class="max-w-[1400px] mx-auto px-8 lg:px-16 pt-6 pb-16 bg-[#F5F5F5]">
 
-      <div class="flex justify-between items-end mb-12">
-        <h2 class="text-3xl font-bold text-slate-900">Healthy Cat Food<br/>Options</h2>
-        <p class="text-xs text-slate-500 max-w-xs text-right hidden md:block">
-            Discover our premium selection of healthy and nutritious cat food.
-        </p>
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 gap-4">
+      <h2 class="text-5xl font-black text-[#1c1e27] leading-[0.95]">
+        Healthy Cat Food<br />Options
+      </h2>
+      <p class="text-[#495166] text-lg max-w-xs leading-snug">
+        every cat has unique dietary needs, and at maw care, we've got them covered!
+      </p>
+    </div>
+
+    <!-- Top Row: 3 Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
+
+      <!-- Card 1: Dry Food -->
+      <div
+        class="bg-[#1c1e27] rounded-[2.5rem] p-8 flex flex-col items-start justify-center overflow-hidden relative h-[280px] group cursor-pointer hover:shadow-2xl transition-all duration-300">
+        <div class="z-10">
+          <h3 class="text-white text-2xl font-bold leading-snug mb-1">Dry Food<br /><span
+              class="font-normal">(Kibble)</span></h3>
+          <p class="text-[#ff734d] font-black text-lg mt-4">$40.00</p>
+          <a href="#" class="text-white/60 text-sm underline hover:text-white transition-colors">Buy Product</a>
+        </div>
+        <img src="/food_dry_kibble.png" alt="Dry Kibble Food"
+          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-
-        <!-- Card 1 -->
-        <div class="bg-[#1A1A1A] rounded-3xl p-4 text-white flex flex-col justify-between h-64 group cursor-pointer">
-            <div class="flex justify-between items-start">
-                <div>
-                    <h3 class="font-bold text-lg">Dry Food</h3>
-                    <p class="text-xs text-gray-400">(Adult)</p>
-                </div>
-                <div class="w-8 h-8 rounded-full border border-gray-600 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                    </svg>
-                </div>
-            </div>
-            <div class="self-center w-32 h-32">
-                <img src="https://placehold.co/200x200/333/fff?text=Dry+Food" alt="Dry Food" class="w-full h-full object-contain" />
-            </div>
-            <p class="text-xs font-bold text-orange-400">Shop Now</p>
+      <!-- Card 2: Wet Food -->
+      <div
+        class="bg-[#e8e9eb] rounded-[2.5rem] p-8 flex flex-col items-start justify-center overflow-hidden relative h-[280px] group cursor-pointer hover:shadow-2xl transition-all duration-300">
+        <div class="z-10">
+          <h3 class="text-[#1c1e27] text-2xl font-bold leading-snug mb-1">Wet Food<br /><span
+              class="font-normal">(Canned)</span></h3>
+          <p class="text-[#ff734d] font-black text-lg mt-4">$80.00</p>
+          <a href="#" class="text-[#495166] text-sm underline hover:text-[#1c1e27] transition-colors">Buy Product</a>
         </div>
-
-        <!-- Card 2 -->
-        <div class="bg-[#FF9F43] rounded-3xl p-4 text-white flex flex-col justify-between h-64 group cursor-pointer">
-            <div class="flex justify-between items-start">
-                <div>
-                    <h3 class="font-bold text-lg">Wet Food</h3>
-                    <p class="text-xs text-white/80">(Kitten)</p>
-                </div>
-                <div class="w-8 h-8 rounded-full border border-white/40 flex items-center justify-center group-hover:bg-white group-hover:text-orange-500 transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                    </svg>
-                </div>
-            </div>
-            <div class="self-center w-32 h-32">
-                <img src="https://placehold.co/200x200/fb923c/fff?text=Wet+Food" alt="Wet Food" class="w-full h-full object-contain" />
-            </div>
-            <p class="text-xs font-bold text-white">Shop Now</p>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="bg-[#1A1A1A] rounded-3xl p-4 text-white flex flex-col justify-between h-64 group cursor-pointer">
-            <div class="flex justify-between items-start">
-                <div>
-                    <h3 class="font-bold text-lg">Organic</h3>
-                    <p class="text-xs text-gray-400">Natural Food</p>
-                </div>
-                <div class="w-8 h-8 rounded-full border border-gray-600 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                    </svg>
-                </div>
-            </div>
-            <div class="self-center w-32 h-32">
-                <img src="https://placehold.co/200x200/333/fff?text=Organic" alt="Organic" class="w-full h-full object-contain" />
-            </div>
-            <p class="text-xs font-bold text-orange-400">Shop Now</p>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="bg-[#FF9F43] rounded-3xl p-4 text-white flex flex-col justify-between h-64 group cursor-pointer">
-            <div class="flex justify-between items-start">
-                <div>
-                    <h3 class="font-bold text-lg">Treats</h3>
-                    <p class="text-xs text-white/80">Flavors</p>
-                </div>
-                <div class="w-8 h-8 rounded-full border border-white/40 flex items-center justify-center group-hover:bg-white group-hover:text-orange-500 transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                    </svg>
-                </div>
-            </div>
-            <div class="self-center w-32 h-32">
-                <img src="https://placehold.co/200x200/fb923c/fff?text=Treats" alt="Treats" class="w-full h-full object-contain" />
-            </div>
-            <p class="text-xs font-bold text-white">Shop Now</p>
-        </div>
-
+        <img src="/food_wet_canned.png" alt="Wet Canned Food"
+          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
       </div>
 
-      <div class="mt-8 text-center md:text-right">
-        <a href="#" class="text-orange-500 text-sm font-bold hover:underline">EXPLORE ALL CATEGORIES</a>
+      <!-- Card 3: Raw Freeze Dried -->
+      <div
+        class="bg-[#1c1e27] rounded-[2.5rem] p-8 flex flex-col items-start justify-center overflow-hidden relative h-[280px] group cursor-pointer hover:shadow-2xl transition-all duration-300">
+        <div class="z-10">
+          <h3 class="text-white text-2xl font-bold leading-snug mb-1">Raw Food<br /><span class="font-normal">Freeze
+              Dried</span></h3>
+          <p class="text-[#ff734d] font-black text-lg mt-4">$90.00</p>
+          <a href="#" class="text-white/60 text-sm underline hover:text-white transition-colors">Buy Product</a>
+        </div>
+        <img src="/food_raw_freeze.png" alt="Raw Freeze Dried Food"
+          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
       </div>
 
     </div>
+
+    <!-- Bottom Row: 2 Cards + Link -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+      <!-- Card 4: Organic Food -->
+      <div
+        class="bg-[#e8e9eb] rounded-[2.5rem] p-8 flex flex-col items-start justify-center overflow-hidden relative h-[260px] group cursor-pointer hover:shadow-2xl transition-all duration-300">
+        <div class="z-10">
+          <h3 class="text-[#1c1e27] text-2xl font-bold leading-snug mb-1">Organic &<br />Natural Food</h3>
+          <p class="text-[#ff734d] font-black text-lg mt-4">$110.00</p>
+          <a href="#" class="text-[#495166] text-sm underline hover:text-[#1c1e27] transition-colors">Buy Product</a>
+        </div>
+        <img src="/food_organic.png" alt="Organic Natural Food"
+          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+      </div>
+
+      <!-- Card 5: Kitten Food -->
+      <div
+        class="bg-[#1c1e27] rounded-[2.5rem] p-8 flex flex-col items-start justify-center overflow-hidden relative h-[260px] group cursor-pointer hover:shadow-2xl transition-all duration-300">
+        <div class="z-10">
+          <h3 class="text-white text-2xl font-bold leading-snug mb-1">Kitten-<br />Specific Food</h3>
+          <p class="text-[#ff734d] font-black text-lg mt-4">$40.00</p>
+          <a href="#" class="text-white/60 text-sm underline hover:text-white transition-colors">Buy Product</a>
+        </div>
+        <img src="/food_kitten.png" alt="Kitten Specific Food"
+          class="absolute right-0 bottom-0 h-full w-1/2 object-cover opacity-90 group-hover:scale-105 transition-transform duration-500 pointer-events-none" />
+      </div>
+
+      <!-- Discover Link -->
+      <div class="flex items-center justify-center">
+        <a href="#"
+          class="text-[#ff734d] font-bold text-lg underline underline-offset-8 decoration-2 hover:opacity-70 transition-opacity whitespace-nowrap">
+          discover more products
+        </a>
+      </div>
+
+    </div>
+
   </section>
 </template>
+
+<script setup>
+</script>
+
+<style scoped></style>

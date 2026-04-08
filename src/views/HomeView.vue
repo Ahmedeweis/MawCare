@@ -2,8 +2,7 @@
   <div class="font-sans antialiased text-slate-900 bg-[#F5F5F5] min-h-screen">
     <NavBar />
     <HeroSection />
-    <ServicesStrip />
-    <InfoSection />
+    <ServicesSection />
     <WellnessSection />
     <FoodSection />
     <TrainingSection />
@@ -16,8 +15,7 @@
 <script setup>
 import NavBar from '../components/landing/NavBar.vue'
 import HeroSection from '../components/landing/HeroSection.vue'
-import ServicesStrip from '../components/landing/ServicesStrip.vue'
-import InfoSection from '../components/landing/InfoSection.vue'
+import ServicesSection from '../components/landing/ServicesSection.vue'
 import WellnessSection from '../components/landing/WellnessSection.vue'
 import FoodSection from '../components/landing/FoodSection.vue'
 import TrainingSection from '../components/landing/TrainingSection.vue'

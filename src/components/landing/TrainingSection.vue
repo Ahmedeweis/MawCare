@@ -1,59 +1,89 @@
 <template>
-  <section class="px-8 py-16 bg-[#EAEAEA]">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+  <section class="max-w-[1400px] mx-auto px-8 lg:px-16 py-24 bg-[#F5F5F5] relative overflow-hidden">
 
-      <!-- Left Images -->
-      <div class="relative h-[500px]">
-        <!-- Main Image -->
-        <div class="absolute left-0 top-0 w-64 h-80 rounded-[3rem] overflow-hidden shadow-xl z-10">
-            <img src="https://placehold.co/300x400/f1f5f9/1e293b?text=Woman+Cat" alt="Training" class="w-full h-full object-cover" />
+    <!-- Background squiggly lines (top-left & bottom-right) -->
+    <svg class="absolute left-0 top-8 w-24 h-24 text-[#1c1e27] opacity-20 pointer-events-none" viewBox="0 0 100 100">
+      <path d="M80 10 Q 50 30, 60 60 T 20 90" stroke="currentColor" stroke-width="3" fill="none" />
+    </svg>
+    <svg class="absolute right-10 bottom-10 w-32 h-32 text-[#1c1e27] opacity-10 pointer-events-none" viewBox="0 0 100 100">
+      <path d="M10 80 Q 40 50, 50 20 T 90 10" stroke="currentColor" stroke-width="3" fill="none" />
+    </svg>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
+
+      <!-- LEFT: Two cards layout matching Wellness style -->
+      <div class="relative flex items-center justify-center h-[600px]">
+        <!-- First Card -->
+        <div class="w-[300px] h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-10 -translate-x-12 mt-10">
+          <img src="/training_woman_cat.png" alt="Woman with Cat" class="w-full h-full object-cover" />
         </div>
-        <!-- Secondary Image -->
-        <div class="absolute right-10 bottom-10 w-56 h-56 rounded-full overflow-hidden border-4 border-white shadow-lg z-20">
-            <img src="https://placehold.co/300x300/fed7aa/1e293b?text=Cat+Eating" alt="Cat Eating" class="w-full h-full object-cover" />
+        <!-- Second Card -->
+        <div class="w-[300px] h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-20 translate-x-12 -translate-y-12">
+          <img src="/training_vet_cat.png" alt="Cat Training" class="w-full h-full object-cover" />
         </div>
-        <!-- Decorative Line -->
-        <svg class="absolute left-1/2 top-1/4 w-48 h-48 text-slate-800 z-0" viewBox="0 0 100 100" fill="none" stroke="currentColor">
-             <path d="M0 0 Q 50 50, 100 100" stroke-width="1" />
+        <!-- Background Squiggle -->
+        <svg class="absolute -right-20 bottom-10 w-48 h-48 text-[#ff734d] opacity-30 z-0" viewBox="0 0 100 100">
+          <path d="M0 50 Q 25 75, 50 50 T 100 50" stroke="currentColor" stroke-width="4" fill="none" />
         </svg>
       </div>
 
-      <!-- Right Content -->
-      <div>
-        <h2 class="text-4xl font-bold text-slate-900 mb-6">Behavior Training</h2>
-        <p class="text-slate-500 mb-8">
-            Understanding your cat's behavior is key to a happy relationship. We offer expert training guides.
-        </p>
-
-        <div class="space-y-6 mb-10">
-            <div class="flex gap-4">
-                <div class="w-2 h-2 rounded-full bg-orange-500 mt-2 shrink-0"></div>
-                <div>
-                    <h4 class="font-bold text-slate-900">Behavior Assessment</h4>
-                    <p class="text-xs text-slate-500">Identify the root cause of behavioral issues.</p>
-                </div>
-            </div>
-            <div class="flex gap-4">
-                <div class="w-2 h-2 rounded-full bg-orange-500 mt-2 shrink-0"></div>
-                <div>
-                    <h4 class="font-bold text-slate-900">Custom Training Plans</h4>
-                    <p class="text-xs text-slate-500">Tailored solutions for your cat's specific needs.</p>
-                </div>
-            </div>
-            <div class="flex gap-4">
-                <div class="w-2 h-2 rounded-full bg-orange-500 mt-2 shrink-0"></div>
-                <div>
-                    <h4 class="font-bold text-slate-900">Ongoing Support</h4>
-                    <p class="text-xs text-slate-500">We are here to help you every step of the way.</p>
-                </div>
-            </div>
+      <!-- RIGHT: Content -->
+      <div class="flex flex-col items-start gap-8">
+        <div>
+          <h2 class="text-6xl font-black text-[#1c1e27] leading-[0.95] mb-6">
+            Behavior Training
+          </h2>
+          <p class="text-[#495166] text-xl font-medium leading-relaxed max-w-[400px]">
+            understanding your cat's behavior with expert training
+          </p>
         </div>
 
-        <button class="bg-orange-400 text-white px-8 py-3 rounded-full font-medium hover:bg-orange-500 transition-colors shadow-lg shadow-orange-200">
-            Get Training
+        <div class="flex flex-col gap-8 w-full">
+          <h3 class="text-2xl font-black text-[#1c1e27]">Key Features</h3>
+
+          <ul class="flex flex-col gap-6">
+            <li class="flex gap-4 items-start group">
+              <div class="w-4 h-4 rounded-full bg-[#ff734d] mt-1.5 shrink-0 group-hover:scale-125 transition-transform"></div>
+              <div>
+                <h4 class="text-lg font-black text-[#1c1e27]">behavior assessment:</h4>
+                <p class="text-[#495166] text-base font-medium max-w-[360px]">
+                  one-on-one evaluations to understand your cat's needs.
+                </p>
+              </div>
+            </li>
+
+            <li class="flex gap-4 items-start group">
+              <div class="w-4 h-4 rounded-full bg-[#ff734d] mt-1.5 shrink-0 group-hover:scale-125 transition-transform"></div>
+              <div>
+                <h4 class="text-lg font-black text-[#1c1e27]">custom training plans:</h4>
+                <p class="text-[#495166] text-base font-medium max-w-[360px]">
+                  solutions for issues like litter box problems, scratching, or aggression.
+                </p>
+              </div>
+            </li>
+
+            <li class="flex gap-4 items-start group">
+              <div class="w-4 h-4 rounded-full bg-[#ff734d] mt-1.5 shrink-0 group-hover:scale-125 transition-transform"></div>
+              <div>
+                <h4 class="text-lg font-black text-[#1c1e27]">ongoing support:</h4>
+                <p class="text-[#495166] text-base font-medium max-w-[360px]">
+                  continuous guidance to ensure long-term results and a happy, healthy relationship.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <button class="bg-[#ff734d] text-white px-10 py-5 rounded-full font-black text-xl hover:scale-105 transition-transform shadow-xl shadow-orange-200 mt-2">
+          Get Training
         </button>
       </div>
 
     </div>
   </section>
 </template>
+
+<script setup>
+</script>
+
+<style scoped></style>
