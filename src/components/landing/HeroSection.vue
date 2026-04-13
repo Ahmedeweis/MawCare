@@ -1,5 +1,5 @@
 <template>
-  <section
+  <section id="home"
     class="w-full px-6 md:px-12 lg:px-20 pt-28 pb-20 relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-transparent">
 
     <div
@@ -77,7 +77,6 @@
             <img src="/woman.png" alt="Happy Cat Owner"
               class="h-[260px] md:h-[350px] object-cover transition-transform duration-700 hover:scale-110" />
           </div>
-          <h1>s</h1>
         </div>
 
         <!-- Trust Stats -->

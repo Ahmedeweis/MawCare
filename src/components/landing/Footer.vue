@@ -8,12 +8,9 @@
       <div class="flex flex-col gap-6">
         <!-- Logo -->
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 bg-[#ff734d] rounded-xl flex items-center justify-center shrink-0">
+          <div class="rounded-xl flex items-center justify-center shrink-0">
             <!-- Paw icon -->
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-6 h-6">
-              <path
-                d="M12 21.5c-4 0-6.5-2.5-7-6.5-.2-2 .5-4 2-5 1.7-1.3 4.3-.8 5 0 .7-.8 3.3-1.3 5 0 1.5 1 2.2 3 2 5-.5 4-3 6.5-7 6.5zM7.5 7C6.1 7 5 5.9 5 4.5S6.1 2 7.5 2 10 3.1 10 4.5 8.9 7 7.5 7zm9 0C15.1 7 14 5.9 14 4.5S15.1 2 16.5 2 19 3.1 19 4.5 17.9 7 16.5 7zM4 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm16 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" />
-            </svg>
+            <img src="/catfooter.png" alt="MawCare Logo" class="w-20 h-20 object-contain" />
           </div>
           <span class="text-2xl font-black tracking-tight">
             <span class="text-[#ff734d]">Maw</span>care
@@ -26,15 +23,19 @@
 
         <!-- Social Icons -->
         <div class="flex items-center gap-3 mt-2">
-          <a href="#"
-            class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#ff734d] transition-colors duration-300">
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/Wesso00" target="_blank" rel="noopener noreferrer"
+            style="background-color: white;"
+            class="w-9 h-9 rounded-xl bg-white text-black flex items-center justify-center hover:bg-[#ff734d] hover:text-[#ff734d] transition-all duration-300 shadow-sm">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
             </svg>
           </a>
-          <a href="#"
-            class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#ff734d] transition-colors duration-300">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/ahmed_eweis0/" target="_blank" rel="noopener noreferrer"
+            style="background-color: white;"
+            class="w-9 h-9 rounded-xl bg-white text-black flex items-center justify-center hover:bg-[#ff734d] hover:text-[#ff734d] transition-all duration-300 shadow-sm">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -42,8 +43,10 @@
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
             </svg>
           </a>
-          <a href="#"
-            class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#ff734d] transition-colors duration-300">
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/ahmed-eweis/" target="_blank" rel="noopener noreferrer"
+            style="background-color: white;"
+            class="w-9 h-9 rounded-xl bg-white text-black flex items-center justify-center hover:bg-[#ff734d] hover:text-[#ff734d] transition-all duration-300 shadow-sm">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
@@ -51,8 +54,10 @@
               <circle cx="4" cy="4" r="2"></circle>
             </svg>
           </a>
-          <a href="#"
-            class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#ff734d] transition-colors duration-300">
+          <!-- YouTube -->
+          <a href="https://www.youtube.com/@ahmed_eweis0" target="_blank" rel="noopener noreferrer"
+            style="background-color: white;"
+            class="w-9 h-9 rounded-xl bg-white text-black flex items-center justify-center hover:bg-[#ff734d] hover:text-[#ff734d] transition-all duration-300 shadow-sm">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path
@@ -68,14 +73,14 @@
       <div>
         <h4 class="font-black text-lg mb-8">Quick Links</h4>
         <div class="grid grid-cols-2 gap-x-8 gap-y-4">
-          <a href="#" class="text-white/60 text-base font-medium hover:text-white transition-colors">About Us</a>
-          <a href="#" class="text-white/60 text-base font-medium hover:text-white transition-colors">Grooming
-            Packages</a>
-          <a href="#" class="text-white/60 text-base font-medium hover:text-white transition-colors">Training</a>
-          <a href="#" class="text-white/60 text-base font-medium hover:text-white transition-colors">Wellness
-            Consultations</a>
-          <a href="#" class="text-white/60 text-base font-medium hover:text-white transition-colors">Cat Boarding</a>
-          <a href="#" class="text-white/60 text-base font-medium hover:text-white transition-colors">Contact Us</a>
+          <router-link to="/#home"
+            class="text-white/60 text-base font-medium hover:text-white transition-colors">Home</router-link>
+          <a href="/food" class="text-white/60 text-base font-medium hover:text-white transition-colors">Food</a>
+          <a href="/#wellness"
+            class="text-white/60 text-base font-medium hover:text-white transition-colors">Grooming</a>
+          <a href="/#training"
+            class="text-white/60 text-base font-medium hover:text-white transition-colors">Training</a>
+          <a href="/#faq" class="text-white/60 text-base font-medium hover:text-white transition-colors">FAQ</a>
         </div>
       </div>
 
