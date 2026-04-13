@@ -7,8 +7,9 @@
 
       <!-- LEFT COLUMN: The Headline & Hook -->
       <div class="flex flex-col items-start lg:text-left text-center lg:items-start order-1">
-        <h1 class="hero-title font-black text-[#1c1e27] leading-[0.9] tracking-tighter mb-6 md:mb-8">
-          Maw<br />Care
+        <h1
+          class="hero-title w-full text-center md:text-left font-black text-[#1c1e27] leading-[0.9] tracking-tighter mb-6 md:mb-8">
+          Maw <span class="hidden md:inline">&nbsp;</span><br class="hidden md:block" /> Care
         </h1>
         <p
           class="text-[#495166] text-[1.15rem] md:text-[1.5rem] font-medium leading-tight mb-8 md:mb-12 max-w-[320px] mx-auto lg:mx-0">
@@ -16,12 +17,12 @@
         </p>
 
         <button
-          class="bg-white text-[#1c1e27] px-8 py-4 md:px-10 md:py-5 rounded-full font-black text-base md:text-lg shadow-[0_20px_50px_rgba(0,0,0,0.08)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.12)] hover:-translate-y-1 transition-all duration-500 whitespace-nowrap mx-auto lg:mx-0 min-h-[56px] md:min-h-[60px]">
+          class="hidden md:inline-block bg-white text-[#1c1e27] px-8 py-4 md:px-10 md:py-5 rounded-full font-black text-base md:text-lg shadow-[0_20px_50px_rgba(0,0,0,0.08)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.12)] hover:-translate-y-1 transition-all duration-500 whitespace-nowrap mx-auto lg:mx-0 min-h-[56px] md:min-h-[60px]">
           Get Started!
         </button>
 
         <!-- Rating Cluster -->
-        <div class="mt-8 md:mt-16 lg:mt-24 flex items-center gap-4 md:gap-6 mx-auto lg:mx-0">
+        <div class="mt-8 md:mt-16 lg:mt-24 hidden md:flex items-center gap-4 md:gap-6 mx-auto lg:mx-0">
           <div
             class="w-14 h-14 md:w-16 md:h-16 bg-[#ff734d] rounded-2xl flex items-center justify-center text-white shrink-0 shadow-[0_20px_40px_rgba(255,115,77,0.3)]">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
@@ -73,7 +74,8 @@
               class="text-[#ff734d] font-black text-[9px] md:text-[10px] absolute right-2 top-2 bg-orange-50 px-1.5 py-0.5 rounded-full shadow-sm">8k+</span>
             <span class="font-black text-[#1c1e27] text-[10px] md:text-[11px] uppercase tracking-tighter">Join Us</span>
           </div>
-          <div class="overflow-hidden rounded-[2rem] md:rounded-[3rem] shadow-[0_30px_70px_rgba(0,0,0,0.1)] border border-gray-100">
+          <div
+            class="overflow-hidden rounded-[2rem] md:rounded-[3rem] shadow-[0_30px_70px_rgba(0,0,0,0.1)] border border-gray-100">
             <img src="/woman.png" alt="Happy Cat Owner"
               class="w-full h-auto max-h-[260px] md:max-h-none md:h-[350px] object-cover transition-transform duration-700 hover:scale-110" />
           </div>

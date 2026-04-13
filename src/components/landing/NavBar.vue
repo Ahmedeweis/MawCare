@@ -93,6 +93,14 @@ watch(() => route.fullPath, () => {
   isMobileMenuOpen.value = false
 })
 
+watch(isMobileMenuOpen, (isOpen) => {
+  if (isOpen) {
+    document.body.style.overflow = 'hidden'
+  } else {
+    document.body.style.overflow = ''
+  }
+})
+
 const handleScroll = () => {
   isScrolled.value = window.scrollY > 50
 }

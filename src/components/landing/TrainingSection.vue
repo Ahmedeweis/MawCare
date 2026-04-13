@@ -12,17 +12,17 @@
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
 
       <!-- LEFT: Two cards layout matching Wellness style -->
-      <div class="relative flex items-center justify-center h-[600px]">
+      <div class="relative flex flex-col lg:block items-center justify-center lg:h-[600px] gap-8 lg:gap-0 w-full mb-10 lg:mb-0">
         <!-- First Card -->
-        <div class="w-[300px] h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-10 -translate-x-12 mt-10">
+        <div class="w-full lg:w-[300px] h-[300px] sm:h-[400px] lg:h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-10 lg:-translate-x-12 lg:mt-10">
           <img src="/training_woman_cat.png" alt="Woman with Cat" class="w-full h-full object-cover" />
         </div>
         <!-- Second Card -->
-        <div class="w-[300px] h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-20 translate-x-12 -translate-y-12">
+        <div class="w-full lg:w-[300px] h-[300px] sm:h-[400px] lg:h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-20 lg:translate-x-12 lg:-translate-y-12">
           <img src="/training_vet_cat.png" alt="Cat Training" class="w-full h-full object-cover" />
         </div>
-        <!-- Background Squiggle -->
-        <svg class="absolute -right-20 bottom-10 w-48 h-48 text-[#ff734d] opacity-30 z-0" viewBox="0 0 100 100">
+        <!-- Background Squiggle (Hidden on mobile to keep layout clean) -->
+        <svg class="hidden lg:block absolute -right-20 bottom-10 w-48 h-48 text-[#ff734d] opacity-30 z-0" viewBox="0 0 100 100">
           <path d="M0 50 Q 25 75, 50 50 T 100 50" stroke="currentColor" stroke-width="4" fill="none" />
         </svg>
       </div>
@@ -30,7 +30,7 @@
       <!-- RIGHT: Content -->
       <div class="flex flex-col items-start gap-8">
         <div>
-          <h2 class="text-6xl font-black text-[#1c1e27] leading-[0.95] mb-6">
+          <h2 class="text-3xl md:text-5xl lg:text-6xl font-black text-[#1c1e27] leading-[0.95] mb-4 md:mb-6">
             Behavior Training
           </h2>
           <p class="text-[#495166] text-xl font-medium leading-relaxed max-w-[400px]">

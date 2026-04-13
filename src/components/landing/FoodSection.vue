@@ -3,7 +3,7 @@
 
     <!-- Header -->
     <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 gap-4">
-      <h2 class="text-5xl font-black text-[#1c1e27] leading-[0.95]">
+      <h2 class="text-3xl md:text-5xl font-black text-[#1c1e27] leading-[0.95]">
         Healthy Cat Food<br />Options
       </h2>
       <p class="text-[#495166] text-lg max-w-xs leading-snug">

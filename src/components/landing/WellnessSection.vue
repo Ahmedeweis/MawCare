@@ -13,13 +13,15 @@
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
       <!-- Left Content -->
       <div class="flex flex-col items-start gap-8">
-        <div>
-          <h2 class="text-6xl font-black text-[#1c1e27] leading-[0.95] mb-6">
-            The Perfection Of<br />Groomed Cats
+        <div class="text-center lg:text-left">
+          <h2
+            class="text-3xl sm:text-4xl md:text-6xl font-black text-[#1c1e27] leading-[0.95] mb-4 md:mb-6 tracking-tighter">
+            The Perfection Of<br>Groomed Cats
           </h2>
           <p class="text-[#495166] text-xl font-medium leading-relaxed max-w-[380px]">
             at maw care, we take pride in pampering and grooming every cat to their finest.
           </p>
+
         </div>
 
         <div class="flex flex-col gap-8">
@@ -65,23 +67,16 @@
       </div>
 
       <!-- Right Images -->
-      <div class="relative flex items-center justify-center h-[600px]">
+      <div class="flex flex-col gap-8 w-full z-10">
         <!-- First Card (Team) -->
-        <div
-          class="w-[300px] h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-10 -translate-x-12 mt-10">
+        <div class="w-full h-[300px] sm:h-[400px] bg-white rounded-[3rem] overflow-hidden shadow-2xl">
           <img src="/wellness_team.png" alt="Vet Team" class="w-full h-full object-cover" />
         </div>
 
         <!-- Second Card (Nurse) -->
-        <div
-          class="w-[300px] h-[450px] bg-white rounded-[3rem] overflow-hidden shadow-2xl relative z-20 translate-x-12 -translate-y-12">
+        <div class="w-full h-[300px] sm:h-[400px] bg-white rounded-[3rem] overflow-hidden shadow-2xl">
           <img src="/wellness_nurse.png" alt="Nurse with Cat" class="w-full h-full object-cover" />
         </div>
-
-        <!-- Extra Background Squiggle for context -->
-        <svg class="absolute -right-20 bottom-10 w-48 h-48 text-[#ff734d] opacity-30 z-0" viewBox="0 0 100 100">
-          <path d="M0 50 Q 25 75, 50 50 T 100 50" stroke="currentColor" stroke-width="4" fill="none" />
-        </svg>
       </div>
     </div>
   </section>
