@@ -35,14 +35,16 @@
             class="text-[15px] font-bold text-[#1c1e27] hover:text-[#ff734d] transition-all duration-300">FAQ</router-link>
         </div>
 
-        <!-- Circular Hamburger Button -->
+        <!-- Mobile Menu Button -->
         <button @click="isMobileMenuOpen = !isMobileMenuOpen"
-          class="w-12 h-12 bg-[#1c1e27] rounded-full flex flex-col items-center justify-center gap-1.5 hover:bg-[#ff734d] transition-all duration-300 z-[60] group"
+          class="w-11 h-11 bg-[#1c1e27] rounded-full flex items-center justify-center hover:bg-[#ff734d] transition-all duration-300 z-[60] relative shadow-lg shadow-black/10 lg:hidden"
           aria-label="Menu">
-          <span class="w-5 h-[2px] bg-white rounded-full transition-all duration-300"
-            :class="{ 'rotate-45 translate-y-[4px]': isMobileMenuOpen }"></span>
-          <span class="w-5 h-[2px] bg-white rounded-full transition-all duration-300"
-            :class="{ '-rotate-45 -translate-y-[4px]': isMobileMenuOpen }"></span>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="white"
+            class="w-5 h-5">
+            <path v-if="!isMobileMenuOpen" stroke-linecap="round" stroke-linejoin="round"
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path>
+            <path v-else stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
         </button>
       </div>
 
@@ -80,10 +82,16 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted, onUnmounted, watch } from 'vue'
+import { useRoute } from 'vue-router'
 
 const isMobileMenuOpen = ref(false)
 const isScrolled = ref(false)
+const route = useRoute()
+
+watch(() => route.fullPath, () => {
+  isMobileMenuOpen.value = false
+})
 
 const handleScroll = () => {
   isScrolled.value = window.scrollY > 50

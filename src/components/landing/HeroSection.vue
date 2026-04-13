@@ -1,6 +1,6 @@
 <template>
   <section id="home"
-    class="w-full px-6 md:px-12 lg:px-20 pt-28 pb-20 relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-transparent">
+    class="w-full px-6 md:px-12 lg:px-20 pt-24 pb-12 lg:pt-28 lg:pb-20 relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-transparent">
 
     <div
       class="grid grid-cols-1 lg:grid-cols-[1.1fr_1.8fr_1.1fr] gap-8 lg:gap-16 items-center w-full max-w-[1600px] mx-auto z-10">
@@ -21,7 +21,7 @@
         </button>
 
         <!-- Rating Cluster -->
-        <div class="mt-12 md:mt-16 lg:mt-24 flex items-center gap-4 md:gap-6 mx-auto lg:mx-0">
+        <div class="mt-8 md:mt-16 lg:mt-24 flex items-center gap-4 md:gap-6 mx-auto lg:mx-0">
           <div
             class="w-14 h-14 md:w-16 md:h-16 bg-[#ff734d] rounded-2xl flex items-center justify-center text-white shrink-0 shadow-[0_20px_40px_rgba(255,115,77,0.3)]">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
@@ -54,7 +54,7 @@
           </svg>
         </div>
 
-        <div class="relative z-10 w-full flex justify-center scale-95 lg:scale-110">
+        <div class="relative z-10 w-full flex justify-center scale-100 lg:scale-110">
           <img src="/cat.png" alt="MawCare Hero Cat"
             class="w-[70%] md:w-[70%] lg:w-full max-w-[650px] object-contain drop-shadow-[0_45px_65px_rgba(0,0,0,0.15)] mix-blend-multiply transition-transform duration-700 hover:scale-105" />
         </div>
@@ -64,18 +64,18 @@
       <div
         class="flex flex-col justify-between items-center lg:items-end gap-12 lg:gap-0 order-3 lg:order-3 self-stretch">
         <!-- Community Badge -->
-        <div class="relative mt-4 md:mt-8 lg:mt-32">
+        <div class="relative mt-8 md:mt-8 lg:mt-32 w-full max-w-[320px] md:max-w-none mx-auto lg:mx-0">
           <div
-            class="absolute -left-12 md:-left-16 -top-4 md:-top-6 w-[80px] h-[80px] md:w-[100px] md:h-[100px] bg-white/90 backdrop-blur-md rounded-full shadow-2xl flex flex-col items-center justify-center z-30 border-4 border-white transform hover:scale-110 transition-transform duration-300">
+            class="absolute -left-2 md:-left-16 -top-6 md:-top-6 w-[80px] h-[80px] md:w-[100px] md:h-[100px] bg-white/90 backdrop-blur-md rounded-full shadow-2xl flex flex-col items-center justify-center z-30 border-4 border-white transform hover:scale-110 transition-transform duration-300">
             <img src="/avatars.png" class="w-10 h-5 md:w-14 md:h-7 object-cover rounded-full mix-blend-multiply mb-1"
               alt="Community" />
             <span
               class="text-[#ff734d] font-black text-[9px] md:text-[10px] absolute right-2 top-2 bg-orange-50 px-1.5 py-0.5 rounded-full shadow-sm">8k+</span>
             <span class="font-black text-[#1c1e27] text-[10px] md:text-[11px] uppercase tracking-tighter">Join Us</span>
           </div>
-          <div class="overflow-hidden shadow-[0_30px_70px_rgba(0,0,0,0.1)] border border-gray-100">
+          <div class="overflow-hidden rounded-[2rem] md:rounded-[3rem] shadow-[0_30px_70px_rgba(0,0,0,0.1)] border border-gray-100">
             <img src="/woman.png" alt="Happy Cat Owner"
-              class="h-[260px] md:h-[350px] object-cover transition-transform duration-700 hover:scale-110" />
+              class="w-full h-auto max-h-[260px] md:max-h-none md:h-[350px] object-cover transition-transform duration-700 hover:scale-110" />
           </div>
         </div>
 
