@@ -1,14 +1,14 @@
 {
-  "name": "Press Play – لعبة الصحفيين",
-  "short_name": "PressPlay",
-  "description": "لعبة صحفية تفاعلية: بوت يسألك أسئلة في مواقف واقعية، تجاوب بسرعة، تكسب نقاط أو تخسر… وفي النهاية يظهر لك السكور.",
+  "name": "MawCare - Premium Cat Care",
+  "short_name": "MawCare",
+  "description": "Premium cat care services, healthy food, grooming, and training for your feline friend.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#FDC700",
-  "theme_color": "#FDC700",
+  "background_color": "#1c1e27",
+  "theme_color": "#ff734d",
   "orientation": "portrait",
-  "lang": "ar",
+  "lang": "en",
   "dir": "rtl",
   "icons": [
     {
